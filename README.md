@@ -62,9 +62,9 @@ Estudante de Sistemas de Informação, no 2º período. Estou aprendendo desenvo
 <br> 
 
 
+
 <div align="center">
 
-<img width="100" alt="Perfil" src="https://github.com/user-attachments/assets/8f3b819a-f7a4-455a-afff-af0c9419505a" />
 
 
 <br> 
