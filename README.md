@@ -13,7 +13,7 @@
 </div>
 
 <p align="center" >
-Estudante de Sistemas de Informação, no 2º período. Estou aprendendo desenvolvimento de software na prática, com foco em front-end (React e TypeScript) e também em back-end (Node.js e C#). Costumo organizar meus repositórios com Git Flow, documentar o que faço e usar GitHub Actions para automações simples de CI/CD.
+Estudante de Sistemas de Informação na PUC Minas, com projetos em front-end (React e TypeScript) e back-end (Node.js e C#). Hoje meu foco de estudos é qualidade de software (QA): testes em diferentes camadas, automação e integração contínua. Organizo meus repositórios com Git Flow, documento o que faço e uso GitHub Actions para automações de CI/CD.
 
 </p>
 
