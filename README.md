@@ -12,28 +12,26 @@
 
 </div>
 
-<p align="center" >
-Estudante de Sistemas de Informação na PUC Minas, com projetos em front-end (React e TypeScript) e back-end (Node.js e C#). Hoje meu foco de estudos é qualidade de software (QA): testes em diferentes camadas, automação e integração contínua. Organizo meus repositórios com Git Flow, documento o que faço e uso GitHub Actions para automações de CI/CD.
+<div align="center">
 
-</p>
+Estudante de Sistemas de Informação na PUC Minas, com projetos em front-end (React e TypeScript) e back-end (Node.js e C#). Hoje meu foco de estudos é qualidade de software (QA): testes em diferentes camadas, automação e integração contínua. Organizo meus repositórios com Git Flow, documento o que faço e uso GitHub Actions para automações de CI/CD.
 
 <br>
 
-<!-- Tecnologias  -->
-<div align="center">
 
 <div style="display: inline_block">
 
-  <img align="center" alt="HTML5" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS3" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="JavaScript" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
   <img align="center" alt="TypeScript" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
   <img align="center" alt="React" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
   <img align="center" alt="NodeJS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="C#"  height="40" width="40"  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
+  <img align="center" alt="C#" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
   <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="MySQL" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg"> 
-<img align="center" alt="Git" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+  <img align="center" alt="PostgreSQL" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
+  <img align="center" alt="Docker" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
+  <img align="center" alt="Git" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+
+</div>
  
 </div>
 </div>
@@ -48,15 +46,10 @@ Estudante de Sistemas de Informação na PUC Minas, com projetos em front-end (R
   <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/lauramorgadobastosa/lauramorgadobastos/output/github-contribution-grid-snake.svg">
 </picture>
 
-<h3 align="left"> Projetos e aprendizados</h3>
 
-<br />
 
-> **[mini-erp-dotnet-react](https://github.com/lauramorgadobastos/mini-erp-dotnet-react)** Integração entre um back-end em C# e um front-end em React e TypeScript, com controle de estoque, movimentações e lançamentos financeiros, e ambiente rodando em Docker.
 
->  **[agenda-ia](https://github.com/lauramorgadobastos/agenda-ia)** Uso da API do Google Gemini para transformar texto livre em agendamentos estruturados, salvos em um banco MySQL.
 
->  **[torre-de-hanoi-python](https://github.com/lauramorgadobastos/torre-de-hanoi-python)** Prática de recursão e pilhas em Python, com a lógica validada por testes em Pytest.
 
 <!-- Contatos -->
 <br> 
